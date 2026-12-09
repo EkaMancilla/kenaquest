@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>KenaQuest – Learn English with Safari Friends</title>
+<meta name="claude:search" content="KenaQuest is a free kids' English literacy game with safari animal friends. Children listen to letters, words and sentences read aloud, take picture quizzes, earn stars and awards, and get a certificate with confetti. Works in English and Kiswahili. Similar to Starfall or Koobits.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Free English reading lessons, quizzes and awards for children, with audio and Kiswahili help.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap">
+<style>
+:root{--bg:#fff8e6;--ink:#3b2a17;--card:#fff;--line:#f1dfae;--g:#2e7d32;--o:#f28c28;--y:#ffd23f;--b:#2b7bb9;--br:#8a5a2b;--gr:#6b7280;--sh:0 6px 0 rgba(138,90,43,.15);color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+
+
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Fredoka","Trebuchet MS",system-ui,sans-serif;background:#fff6d6 linear-gradient(#cdeeff,#fff6d6 380px) no-repeat;color:var(--ink);font-size:18px;line-height:1.5}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--card)}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--card);border-bottom:4px solid var(--y)}
+.hd{display:flex;align-items:center;gap:10px;flex-wrap:wrap;max-width:1000px;margin:auto;padding:8px 16px}
+.logo{font-weight:700;font-size:1.6rem;color:var(--g);text-decoration:none;display:flex;gap:8px;align-items:center}
+.logo span{background:var(--y);border-radius:50%;width:42px;height:42px;display:grid;place-items:center;font-size:1.5rem}
+.logo b{color:var(--o)}
+nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+nav a{padding:8px 14px;border-radius:99px;text-decoration:none;color:var(--ink);font-weight:600}
+nav a[aria-current="page"]{background:var(--g);color:#fff}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:4px solid var(--b);outline-offset:2px}
+.wrap{max-width:1000px;margin:auto;padding:20px 16px 40px}
+.card{background:var(--card);border:3px solid var(--line);border-radius:24px;padding:20px;box-shadow:var(--sh)}
+.btn{font:inherit;font-weight:700;border:0;border-radius:99px;padding:12px 24px;min-height:48px;cursor:pointer;text-decoration:none;display:inline-block;box-shadow:0 4px 0 rgba(0,0,0,.2);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:translateY(2px)}
+.sm{padding:8px 16px;min-height:40px;font-size:.95rem}
+.g{background:var(--g);color:#fff}.o{background:var(--o);color:#3b2a17}.y{background:var(--y);color:#3b2a17}.bl{background:var(--b);color:#fff}
+.hero{display:grid;gap:20px;align-items:center;grid-template-columns:1fr 1fr}
+@media(max-width:700px){.hero{grid-template-columns:1fr}}
+.hero svg{width:100%;height:auto;display:block}
+h1{font-size:clamp(1.8rem,5vw,2.8rem);line-height:1.15;margin:.2em 0}
+h2{font-size:1.6rem;margin:1.4em 0 .5em;color:var(--g)}
+h3{margin:.2em 0}
+p{margin:.4em 0}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.bar{height:14px;background:var(--line);border-radius:9px;overflow:hidden;margin:10px 0}.bar i{display:block;height:100%;background:var(--g);transition:width .4s}
+.big{text-align:center}.ltr{font-size:5rem;font-weight:700;color:var(--g);line-height:1.1}
+.em{display:grid;place-items:center;width:1.6em;height:1.6em;border-radius:50%;background:#fff0b3;border:4px solid #ffd23f;margin:0 auto;font-size:5rem;line-height:1;animation:bob 3.2s ease-in-out infinite}.card:not(.big) .em{margin:0 0 6px}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes sway{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(4deg)}}
+@keyframes flap{0%,100%{transform:rotate(0)}50%{transform:rotate(-9deg)}}
+@keyframes swing{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(8deg)}}
+@keyframes wag{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(10deg)}}
+@keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes drift{0%,100%{transform:translateX(0)}50%{transform:translateX(18px)}}
+.neck{transform-origin:148px 182px;animation:sway 4s ease-in-out infinite}.ear{transform-origin:340px 176px;animation:flap 2.6s ease-in-out infinite}.trunk{transform-origin:362px 200px;animation:swing 3s ease-in-out infinite}.tail{transform-origin:200px 250px;animation:wag 1.8s ease-in-out infinite}.mane{transform-origin:225px 232px;animation:breathe 3.4s ease-in-out infinite}.spin{transform-origin:350px 60px;animation:spin 40s linear infinite}.drift{animation:drift 9s ease-in-out infinite}.wd{font-size:2rem;font-weight:700;margin:.2em}
+.sw{color:var(--gr);margin:.2em 0 1em}
+.opts{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:18px 0}
+.opt{font:inherit;font-weight:700;font-size:3rem;background:var(--card);color:var(--ink);border:4px solid var(--line);border-radius:22px;padding:12px;cursor:pointer;min-height:96px}
+.opt:hover{border-color:var(--y)}.opt.tx{font-size:1.4rem}.opt:last-child:nth-child(odd){grid-column:1/-1}
+.opt.ok{border-color:var(--g);background:#d9f2da;color:#1b5e20}.opt.no{border-color:var(--o);animation:sh .4s}
+@keyframes sh{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+.row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+.bd{text-align:center}.bd .ic{font-size:3.2rem}.lock{filter:grayscale(1);opacity:.45}
+.fb{min-height:2em;font-weight:700;text-align:center;font-size:1.3rem}
+.back{display:inline-block;margin-bottom:8px;color:var(--b);font-weight:600}
+#toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 20px;border-radius:99px;z-index:50;opacity:0;pointer-events:none;transition:opacity .3s;max-width:90vw;text-align:center}
+#toast.on{opacity:1}#toast.err{background:#b3261e;color:#fff}
+#cf{position:fixed;inset:0;pointer-events:none;z-index:40}
+.cert{border:10px double var(--o);background:#fffdf3;color:#3b2a17;text-align:center;padding:28px 16px;border-radius:12px}
+.cert h2{font-size:clamp(1.6rem,5vw,2.4rem);color:#2e7d32;margin:.2em}
+.cn{font-size:clamp(2rem,7vw,3.2rem);font-weight:700;color:#c25e00;border-bottom:3px solid var(--y);display:inline-block;min-width:60%;min-height:1.4em}
+input{font:inherit;padding:10px 16px;border-radius:99px;border:3px solid var(--line);background:var(--card);color:var(--ink);min-height:48px;max-width:100%}
+.tbl{display:grid;gap:10px}.pr{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.pr .nm{flex:1 1 180px;font-weight:600}
+footer{background:var(--card);border-top:4px solid var(--y);margin-top:20px}
+.ft{max-width:1000px;margin:auto;padding:24px 16px;display:grid;gap:12px;color:var(--ink)}
+.ft nav{margin:0}
+.ft small{color:var(--gr);font-size:.95rem}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media print{header,footer,.noprint,body::before{display:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="lion" viewBox="0 0 60 60"><circle cx="30" cy="31" r="27" fill="#c46f1a"/><circle cx="13" cy="12" r="7" fill="#c46f1a"/><circle cx="47" cy="12" r="7" fill="#c46f1a"/><circle cx="30" cy="33" r="19" fill="#f7c066"/><circle cx="23" cy="29" r="2.8" fill="#3b2a17"/><circle cx="37" cy="29" r="2.8" fill="#3b2a17"/><path d="M26 36h8l-4 5z" fill="#7a3b1c"/><path d="M30 41v3M24 46q6 4 12 0" stroke="#7a3b1c" stroke-width="2" fill="none" stroke-linecap="round"/></symbol></svg>
+<header><div class="hd">
+<a class="logo" href="#home" aria-label="KenaQuest home"><span><svg width="36" height="36"><use href="#lion"/></svg></span>Kena<b>Quest</b></a>
+<nav aria-label="Main"></nav>
+<button class="btn y sm" id="lg" onclick="switchLang()"></button>
+</div></header>
+<main id="app" tabindex="-1"></main>
+<footer><div class="ft">
+<div id="ftx"></div>
+<div id="act"></div>
+<nav aria-label="Footer"></nav>
+<small id="ftn"></small>
+<div><button class="btn sm" id="rs" style="background:var(--line);color:var(--ink)" onclick="reset()"></button></div>
+</div></footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<canvas id="cf" aria-hidden="true"></canvas>
+<script>
+const $=s=>document.querySelector(s),app=$("#app");
+const shuf=a=>[...a].sort(()=>Math.random()-.5);
+let S={done:{},best:{},aw:[],lang:"en",name:""};
+try{Object.assign(S,JSON.parse(localStorage.getItem("kq")||"{}"))}catch(e){}
+const save=()=>{try{localStorage.setItem("kq",JSON.stringify(S))}catch(e){}};
+const X=()=>S.lang=="sw"?1:0;
+const LET=("A:apple:🍎:tufaha|B:ball:⚽:mpira|C:cat:🐱:paka|D:dog:🐶:mbwa|E:elephant:🐘:tembo|F:fish:🐟:samaki|G:giraffe:🦒:twiga|H:hen:🐔:kuku|I:ice cream:🍦:aiskrimu|J:juice:🧃:juisi|K:kite:🪁:tiara|L:lion:🦁:simba|M:monkey:🐒:nyani|N:nest:🪺:kiota|O:orange:🍊:chungwa|P:pig:🐷:nguruwe|Q:queen:👑:malkia|R:rabbit:🐰:sungura|S:sun:☀️:jua|T:tree:🌳:mti|U:umbrella:☂️:mwavuli|V:van:🚐:gari|W:water:💧:maji|X:x-ray:🦴:eksirei|Y:yam:🍠:kiazi|Z:zebra:🦓:punda milia").split("|").map(x=>{const[t,w,e,s]=x.split(":");return{t,w,e,s}});
+const mk=s=>s.split("|").map(x=>{const[t,e,s2]=x.split(":");return{t,e,s:s2}});
+const LS=[
+{k:"letter",e:"🍎",n:["Letters A–I","Herufi A–I"],items:LET.slice(0,9)},
+{k:"letter",e:"🦁",n:["Letters J–R","Herufi J–R"],items:LET.slice(9,18)},
+{k:"letter",e:"🦓",n:["Letters S–Z","Herufi S–Z"],items:LET.slice(18)},
+{k:"word",e:"🐘",n:["Safari Animals","Wanyama wa Safari"],items:mk("lion:🦁:simba|zebra:🦓:punda milia|giraffe:🦒:twiga|elephant:🐘:tembo|monkey:🐒:nyani|hippo:🦛:kiboko")},
+{k:"word",e:"🏠",n:["Home and School","Nyumbani na Shuleni"],items:mk("mother:👩:mama|father:👨:baba|baby:👶:mtoto|house:🏠:nyumba|book:📖:kitabu|school:🏫:shule")},
+{k:"word",e:"🥭",n:["Yummy Food","Chakula Kitamu"],items:mk("milk:🥛:maziwa|bread:🍞:mkate|banana:🍌:ndizi|mango:🥭:embe|maize:🌽:mahindi|tea:🍵:chai")},
+{k:"sent",e:"👀",n:["My First Sentences","Sentensi Zangu za Kwanza"],items:mk("I see a lion.:🦁:Naona simba.|The sun is hot.:☀️:Jua ni kali.|I eat a mango.:🥭:Nakula embe.|The baby is happy.:👶:Mtoto ana furaha.|I read a book.:📖:Nasoma kitabu.|The fish can swim.:🐟:Samaki anaweza kuogelea.")},
+{k:"sent",e:"🏫",n:["More Sentences","Sentensi Zaidi"],items:mk("The dog can run.:🐶:Mbwa anaweza kukimbia.|Mama has tea.:🍵:Mama ana chai.|I go to school.:🏫:Naenda shuleni.|The bird can fly.:🐦:Ndege anaweza kuruka.|The rain falls down.:🌧️:Mvua inanyesha.|We love our home.:🏠:Tunapenda nyumbani kwetu.")}
+];
+const D={en:{home:"Home",learn:"Learn",awards:"Awards",progress:"Progress",cert:"Certificate",hi:"Learn English. Have fun!",sub:"Listen, learn and play with your safari friends. Every lesson talks to you!",start:"Start learning",cont:"Next lesson",trail:"Safari Trail",listen:"Listen",next:"Next",back:"Back",fin:"Finish",quiz:"Quiz",tq:"Take the quiz",great:"Great job! 🎉",again:"Try again!",done:"Done",nw:"New",cards:"cards",for:"for",s_letter:"Letter Trail",s_word:"Word Hill",s_sent:"Sentence River",lc:"Lesson complete!",nextl:"Next lesson",score:"You got",of:"of",lockc:"Finish all lessons to get your certificate.",name:"Your name",cel:"Celebrate!",ct:"Certificate of Achievement",given:"This certificate is proudly given to",cdone:"for finishing every KenaQuest English lesson. You are a Safari Reader!",nosound:"Sound isn’t working on this device. You can still read and play.",mission:"KenaQuest is free reading fun for every child in Kenya.",grown:"Progress is saved on this device. No sign-up needed.",reset:"Start over",sure:"Tap again to clear progress",resetd:"Progress cleared.",qh:"Listen, then tap the right answer.",ep:"You haven’t started yet. Your first lesson is waiting!",ea:"No awards yet. Finish a lesson to win your first one!",f1:"Listen",f1d:"Hear every letter, word and sentence read out loud.",f2:"Learn",f2d:"Short, friendly lessons with big pictures.",f3:"Play",f3d:"Quizzes, stars, awards and a certificate with confetti!",stars:"Stars",lessonsdone:"Lessons done",best:"Best quiz",save:"Name saved!",pdf:"To keep it: use the Export → PDF button on this page.",q:"Question",earned:"New award:",lang:"Kiswahili",hello:"Hello",foryou:"For you",wt:"Welcome to KenaQuest!",wsub:"Tell us your name and age so your lessons and quizzes fit you.",age:"How old are you?",e1:"Please type your name.",e2:"Please tap your age.",go:"Let’s go!",edit:"Change name or age",l_prof:"Saved profile",l_ls:"Started lesson",l_ld:"Finished lesson",l_aw:"Won award",l_ct:"Opened certificate",act:"My activity",none:"Nothing here yet. Your activity will show up here!",all:"Show all",less:"Show less"},
+sw:{home:"Nyumbani",learn:"Jifunze",awards:"Tuzo",progress:"Maendeleo",cert:"Cheti",hi:"Jifunze Kiingereza. Furahia!",sub:"Sikiliza, jifunze na ucheze na marafiki zako wa safari. Kila somo linaongea nawe!",start:"Anza kujifunza",cont:"Somo linalofuata",trail:"Njia ya Safari",listen:"Sikiliza",next:"Endelea",back:"Rudi",fin:"Maliza",quiz:"Jaribio",tq:"Fanya jaribio",great:"Hongera! 🎉",again:"Jaribu tena!",done:"Imekamilika",nw:"Mpya",cards:"kadi",for:"kwa",s_letter:"Njia ya Herufi",s_word:"Kilima cha Maneno",s_sent:"Mto wa Sentensi",lc:"Umemaliza somo!",nextl:"Somo linalofuata",score:"Umepata",of:"kati ya",lockc:"Maliza masomo yote ili upate cheti chako.",name:"Jina lako",cel:"Sherehekea!",ct:"Cheti cha Mafanikio",given:"Cheti hiki kinatolewa kwa fahari kwa",cdone:"kwa kumaliza masomo yote ya Kiingereza ya KenaQuest. Wewe ni Msomaji wa Safari!",nosound:"Sauti haifanyi kazi kwenye kifaa hiki. Bado unaweza kusoma na kucheza.",mission:"KenaQuest ni furaha ya kusoma bila malipo kwa kila mtoto nchini Kenya.",grown:"Maendeleo huhifadhiwa kwenye kifaa hiki. Hakuna haja ya kujisajili.",reset:"Anza upya",sure:"Gusa tena kufuta maendeleo",resetd:"Maendeleo yamefutwa.",qh:"Sikiliza, kisha gusa jibu sahihi.",ep:"Bado hujaanza. Somo lako la kwanza linakungoja!",ea:"Bado huna tuzo. Maliza somo upate ya kwanza!",f1:"Sikiliza",f1d:"Sikia kila herufi, neno na sentensi ikisomwa kwa sauti.",f2:"Jifunze",f2d:"Masomo mafupi na ya kirafiki yenye picha kubwa.",f3:"Cheza",f3d:"Majaribio, nyota, tuzo na cheti chenye confetti!",stars:"Nyota",lessonsdone:"Masomo yaliyokamilika",best:"Jaribio bora",save:"Jina limehifadhiwa!",pdf:"Ili kukihifadhi: tumia kitufe cha Export → PDF kwenye ukurasa huu.",q:"Swali",earned:"Tuzo mpya:",lang:"English",hello:"Habari",foryou:"Kwako",wt:"Karibu KenaQuest!",wsub:"Tuambie jina lako na umri wako ili masomo na majaribio yakufae.",age:"Una umri gani?",e1:"Tafadhali andika jina lako.",e2:"Tafadhali chagua umri wako.",go:"Tuanze!",edit:"Badilisha jina au umri",l_prof:"Wasifu umehifadhiwa",l_ls:"Ameanza somo",l_ld:"Amemaliza somo",l_aw:"Ameshinda tuzo",l_ct:"Amefungua cheti",act:"Shughuli zangu",none:"Bado hakuna kitu hapa. Shughuli zako zitaonekana hapa!",all:"Onyesha zote",less:"Onyesha chache"}};
+const T=k=>D[S.lang][k]||D.en[k]||k;
+const cnt=()=>Object.keys(S.done).length;const REC={1:[1,2,3,4],2:[3,4,5,6,7],3:[5,6,7,8]},need=()=>REC[S.age||2],esc=s=>String(s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
+const stars=()=>cnt()*3+Object.values(S.best).reduce((a,b)=>a+b,0);
+const AW=[
+["🌱","first",["First Steps","Hatua za Kwanza"],["Finish your first lesson","Maliza somo lako la kwanza"],()=>cnt()>=1],
+["🔤","let",["Letter Hero","Shujaa wa Herufi"],["Finish all 3 letter lessons","Maliza masomo yote 3 ya herufi"],()=>[1,2,3].every(i=>S.done[i])],
+["📚","wrd",["Word Wizard","Mchawi wa Maneno"],["Finish all 3 word lessons","Maliza masomo yote 3 ya maneno"],()=>[4,5,6].every(i=>S.done[i])],
+["✏️","snt",["Sentence Star","Nyota ya Sentensi"],["Finish both sentence lessons","Maliza masomo yote 2 ya sentensi"],()=>[7,8].every(i=>S.done[i])],
+["🏆","qz",["Quiz Champion","Bingwa wa Jaribio"],["Get every answer right in a quiz","Jibu kila swali sahihi kwenye jaribio"],()=>!!S.perf],
+["⭐","st",["Star Collector","Mkusanyaji wa Nyota"],["Collect 20 stars","Kusanya nyota 20"],()=>stars()>=20],
+["🦁","all",["Safari Graduate","Mhitimu wa Safari"],["Finish every lesson for your level","Maliza kila somo la kiwango chako"],()=>need().every(i=>S.done[i])]
+];
+const log=(k,a,b,c)=>{(S.log=S.log||[]).push({t:Date.now(),k,a,b,c});if(S.log.length>200)S.log.shift();save();actView()};
+const AGE={1:"4–5",2:"6–7",3:"8–10"};let showAll=0;
+function logTxt(e){const L=LS[e.a-1],n=L?L.n[X()]:"";switch(e.k){case"prof":return `${T("l_prof")}: ${esc(e.a)} (${AGE[e.b]})`;case"ls":return `${T("l_ls")}: ${n}`;case"ld":return `${T("l_ld")}: ${n}`;case"qz":return `${T("quiz")}: ${n} – ${e.b}/${e.c}`;case"aw":{const w=AW.find(x=>x[1]==e.a);return w?`${T("l_aw")}: ${w[0]} ${w[2][X()]}`:""}case"ct":return T("l_ct")}return""}
+function actView(){const el=$("#act");if(!el)return;const l=(S.log||[]).slice().reverse(),v=showAll?l:l.slice(0,8);el.innerHTML=`<h3>📋 ${T("act")}</h3>`+(l.length?`<ul style="list-style:none;padding:0;margin:8px 0;display:grid;gap:6px">${v.map(e=>`<li style="display:flex;gap:10px;flex-wrap:wrap;background:var(--bg);border-radius:12px;padding:8px 12px"><time style="color:var(--gr);font-size:.9rem;min-width:11em">${new Date(e.t).toLocaleString(S.lang=="sw"?"sw-KE":"en-GB",{dateStyle:"medium",timeStyle:"short"})}</time><span>${logTxt(e)}</span></li>`).join("")}</ul>`+(l.length>8?`<button class="btn sm y" onclick="showAll=!showAll;actView()">${showAll?T("less"):T("all")}</button>`:""):`<p>${T("none")}</p>`)}
+function toast(m,err){const t=$("#toast");t.textContent=m;t.className="on"+(err?" err":"");clearTimeout(t.h);t.h=setTimeout(()=>t.className="",3200)}
+function say(t){if(!("speechSynthesis" in window)){toast(T("nosound"),1);return}try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang="en-GB";u.rate=.8;u.pitch=1.1;speechSynthesis.speak(u)}catch(e){toast(T("nosound"),1)}}
+const sp=(l,i)=>l.k=="letter"?`${i.t}. ${i.t} for ${i.w}.`:i.t;
+function confetti(n){const c=$("#cf"),x=c.getContext("2d");c.width=innerWidth;c.height=innerHeight;if(matchMedia("(prefers-reduced-motion:reduce)").matches)n=Math.min(n,40);const cols=["#2e7d32","#f28c28","#ffd23f","#2b7bb9","#8a5a2b"];const p=Array.from({length:n},()=>({x:Math.random()*c.width,y:-20-Math.random()*c.height*.5,r:4+Math.random()*6,vy:2+Math.random()*3,vx:-2+Math.random()*4,c:cols[Math.random()*5|0],a:Math.random()*6}));let f=0;(function d(){x.clearRect(0,0,c.width,c.height);p.forEach(q=>{q.x+=q.vx;q.y+=q.vy;q.a+=.1;x.fillStyle=q.c;x.save();x.translate(q.x,q.y);x.rotate(q.a);x.fillRect(-q.r,-q.r/2,q.r*2,q.r);x.restore()});if(++f<220)requestAnimationFrame(d);else x.clearRect(0,0,c.width,c.height)})()}
+function awardCheck(){const n=AW.filter(a=>a[4]()&&!S.aw.includes(a[1]));if(!n.length)return;n.forEach(a=>{S.aw.push(a[1]);log("aw",a[1])});save();toast(`🏅 ${T("earned")} ${n[0][0]} ${n[0][2][X()]}`);confetti(70)}
+const lc=(l,i)=>`<div class="card"><div class="em" style="font-size:3rem">${l.e}</div><h3>${l.n[X()]}</h3><p>${need().includes(i+1)?"⭐ "+T("foryou")+" · ":""}${S.done[i+1]?"✅ "+T("done"):"🌟 "+T("nw")} · ${l.items.length} ${T("cards")}</p><div class="row" style="justify-content:flex-start"><a class="btn g" href="#lesson-${i+1}">${T("learn")}</a><a class="btn o" href="#quiz-${i+1}">${T("quiz")}</a></div></div>`;
+const R={};
+R.home=()=>{const nx=need().find(i=>!S.done[i])||need()[0];app.innerHTML=`<section class="wrap"><div class="hero"><div><h1>${T("hi")}</h1><p><b>${T("hello")} ${esc(S.name)}! 👋</b></p><p>${T("sub")}</p><p>${T("mission")}</p><div class="row" style="justify-content:flex-start"><a class="btn g" href="#lesson-${nx}">${cnt()?T("cont"):T("start")} ▶</a><a class="btn o" href="#lessons">${T("trail")}</a></div></div>
+<svg viewBox="0 0 420 280" role="img" aria-label="Safari scene with a giraffe, a lion and an elephant under a smiling sun"><rect width="420" height="280" rx="28" fill="#bfe9ff"/><g class="spin"><path d="M350 14v10M350 96v10M304 60h10M386 60h10M326 36l-7-7M374 84l7 7M374 36l7-7M326 84l-7 7" stroke="#ffd23f" stroke-width="5" stroke-linecap="round"/></g><circle cx="350" cy="60" r="28" fill="#ffd23f"/><circle cx="341" cy="56" r="3" fill="#7a4a12"/><circle cx="359" cy="56" r="3" fill="#7a4a12"/><path d="M340 68q10 9 20 0" stroke="#7a4a12" stroke-width="3" fill="none" stroke-linecap="round"/><g class="drift" fill="#fff"><ellipse cx="70" cy="50" rx="30" ry="12"/><ellipse cx="95" cy="42" rx="22" ry="12"/><ellipse cx="200" cy="30" rx="26" ry="10"/><ellipse cx="220" cy="24" rx="18" ry="10"/></g><path d="M0 190Q90 140 190 180T420 165V280H0Z" fill="#a5da83"/><path d="M0 225Q140 185 420 220V280H0Z" fill="#6cbf55"/><path d="M0 255Q200 232 420 252V280H0Z" fill="#4c9f3e"/><path d="M42 208Q46 160 40 130M44 160Q60 140 74 128" stroke="#8a5a2b" stroke-width="8" fill="none" stroke-linecap="round"/><ellipse cx="45" cy="122" rx="48" ry="14" fill="#3f8f3a"/><ellipse cx="78" cy="120" rx="26" ry="10" fill="#4aa043"/><g fill="#f6c343"><rect x="98" y="198" width="9" height="48" rx="4"/><rect x="110" y="198" width="9" height="48" rx="4"/><rect x="134" y="198" width="9" height="48" rx="4"/><rect x="146" y="198" width="9" height="48" rx="4"/><ellipse cx="125" cy="192" rx="36" ry="24"/></g><g fill="#c98a1c"><circle cx="108" cy="186" r="6"/><circle cx="126" cy="199" r="5"/><circle cx="138" cy="184" r="5"/></g><g class="neck"><rect x="146" y="88" width="18" height="100" rx="9" fill="#f6c343"/><ellipse cx="164" cy="82" rx="20" ry="12" fill="#f6c343"/><g fill="#c98a1c"><circle cx="155" cy="112" r="4"/><circle cx="156" cy="136" r="4"/><circle cx="155" cy="160" r="4"/></g><path d="M153 72l-3-12M163 71l1-12" stroke="#8a5a2b" stroke-width="3" stroke-linecap="round"/><circle cx="150" cy="59" r="3.5" fill="#8a5a2b"/><circle cx="164" cy="58" r="3.5" fill="#8a5a2b"/><ellipse cx="148" cy="79" rx="6" ry="3" fill="#e0a92c"/><circle cx="169" cy="80" r="2.6" fill="#3b2a17"/><path d="M170 88q5 2 9-1" stroke="#7a4a12" stroke-width="2" fill="none" stroke-linecap="round"/></g><g class="tail"><path d="M200 250q-24 4-26-18" stroke="#e9a233" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="174" cy="231" r="6" fill="#8a4b12"/></g><ellipse cx="225" cy="257" rx="30" ry="18" fill="#f2b04a"/><ellipse cx="212" cy="270" rx="10" ry="6" fill="#f7c066"/><ellipse cx="238" cy="270" rx="10" ry="6" fill="#f7c066"/><g class="mane"><circle cx="225" cy="232" r="30" fill="#c46f1a"/><circle cx="205" cy="208" r="7" fill="#c46f1a"/><circle cx="245" cy="208" r="7" fill="#c46f1a"/><circle cx="225" cy="234" r="21" fill="#f7c066"/><circle cx="217" cy="229" r="2.8" fill="#3b2a17"/><circle cx="233" cy="229" r="2.8" fill="#3b2a17"/><circle cx="211" cy="238" r="4" fill="#f19a8a" opacity=".6"/><circle cx="239" cy="238" r="4" fill="#f19a8a" opacity=".6"/><path d="M221 236h8l-4 5z" fill="#7a3b1c"/><path d="M225 241v3M219 246q6 4 12 0" stroke="#7a3b1c" stroke-width="2" fill="none" stroke-linecap="round"/></g><path d="M240 200q-12 14-4 30" stroke="#8f9aa6" stroke-width="4" fill="none" stroke-linecap="round"/><g fill="#a3adb8"><rect x="262" y="225" width="20" height="34" rx="7"/><rect x="284" y="225" width="20" height="34" rx="7"/><rect x="312" y="225" width="20" height="34" rx="7"/><rect x="334" y="225" width="20" height="34" rx="7"/><ellipse cx="295" cy="205" rx="56" ry="38"/><circle cx="352" cy="190" r="30"/></g><path d="M358 212q10 10 22 6" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/><g class="ear"><ellipse cx="336" cy="192" rx="20" ry="26" fill="#8f9aa6"/><ellipse cx="336" cy="194" rx="11" ry="17" fill="#d9a9b4"/></g><circle cx="362" cy="182" r="3" fill="#3b2a17"/><g class="trunk"><path d="M360 206q20 4 18 30" stroke="#a3adb8" stroke-width="14" fill="none" stroke-linecap="round"/></g></svg></div>
+<div class="grid" style="margin-top:24px">${[["🔊","f1"],["📖","f2"],["🏆","f3"]].map(([e,k])=>`<div class="card big"><div class="em" style="font-size:3rem">${e}</div><h3>${T(k)}</h3><p>${T(k+"d")}</p></div>`).join("")}</div></section>`};
+R.lessons=()=>{app.innerHTML=`<section class="wrap"><h1>🗺️ ${T("trail")}</h1>${[["letter","s_letter"],["word","s_word"],["sent","s_sent"]].map(([k,z])=>`<h2>${T(z)}</h2><div class="grid">${LS.map((l,i)=>l.k==k?lc(l,i):"").join("")}</div>`).join("")}</section>`};
+R.lesson=id=>{const l=LS[id-1];if(!l)return R.lessons();let i=0,first=!S.done[id];{const q=(S.log||[]).slice(-1)[0];if(!(q&&q.k=="ls"&&q.a==id))log("ls",id)}
+const draw=()=>{const it=l.items[i],last=i==l.items.length-1;
+app.innerHTML=`<section class="wrap"><a class="back" href="#lessons">← ${T("trail")}</a><h1>${l.e} ${l.n[X()]}</h1><div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="${l.items.length}" aria-valuenow="${i+1}"><i style="width:${(i+1)/l.items.length*100}%"></i></div>
+<div class="card big">${l.k=="letter"?`<div class="ltr">${it.t}${it.t.toLowerCase()}</div>`:""}<div class="em">${it.e}</div><p class="wd">${l.k=="letter"?`${it.t} ${T("for")} ${it.w}`:it.t}</p><p class="sw">Kiswahili: ${it.s}</p><button class="btn o" id="pl">🔊 ${T("listen")}</button></div>
+<div class="row">${i?`<button class="btn y" id="pv">◀ ${T("back")}</button>`:""}<button class="btn g" id="nx">${last?T("fin")+" ✓":T("next")+" ▶"}</button></div></section>`;
+$("#pl").onclick=()=>say(sp(l,it));if(i)$("#pv").onclick=()=>{i--;draw()};$("#nx").onclick=()=>last?fin():(i++,draw());$("#nx").focus();say(sp(l,it))};
+const fin=()=>{S.done[id]=1;log("ld",id);app.innerHTML=`<section class="wrap"><div class="card big"><div class="em">🎉</div><h1>${T("lc")}</h1>${first?"<p style='font-size:2rem'>⭐⭐⭐</p>":""}<div class="row"><a class="btn o" href="#quiz-${id}">${T("tq")}</a>${need().some(i=>!S.done[i])?`<a class="btn g" href="#lesson-${need().find(i=>!S.done[i])}">${T("nextl")}</a>`:`<a class="btn g" href="#cert">${T("cert")}</a>`}<a class="btn bl" href="#lessons">${T("trail")}</a></div></div></section>`;say(T("lc")=="Lesson complete!"?"Well done!":"Well done!");confetti(90);awardCheck()};
+draw()};
+R.quiz=id=>{const l=LS[id-1];if(!l)return R.lessons();const B=S.age||2,txt=B==3&&l.k!="letter",qs=shuf(l.items).slice(0,B==1?3:B==2?4:5);let i=0,sc=0,bad=0;
+const draw=()=>{bad=0;const q=qs[i],o=shuf([q,...shuf(l.items.filter(x=>x!=q)).slice(0,B==1?2:3)]);
+app.innerHTML=`<section class="wrap"><a class="back" href="#lessons">← ${T("trail")}</a><h1>${l.e} ${T("quiz")}: ${l.n[X()]}</h1><p>${T("q")} ${i+1} / ${qs.length} · ${T("qh")}</p><div class="bar"><i style="width:${i/qs.length*100}%"></i></div>
+<div class="row"><button class="btn o" id="pl">🔊 ${T("listen")}</button></div><div class="opts">${o.map(x=>`<button class="opt${txt?" tx":""}" aria-label="${x.t}">${l.k=="letter"||txt?x.t:x.e}</button>`).join("")}</div><div class="fb" id="fb"></div><div class="row"><button class="btn g" id="nx" hidden>${T("next")} ▶</button></div></section>`;
+$("#pl").onclick=()=>say(sp(l,q));
+document.querySelectorAll(".opt").forEach((b,k)=>b.onclick=()=>{if(o[k]==q){b.classList.add("ok");if(!bad)sc++;$("#fb").textContent=T("great");document.querySelectorAll(".opt").forEach(x=>x.disabled=true);$("#nx").hidden=false;$("#nx").focus()}else{b.classList.add("no");bad=1;$("#fb").textContent=T("again");b.disabled=true}});
+setTimeout(()=>say(sp(l,q)),250)};
+const end=()=>{S.best[id]=Math.max(S.best[id]||0,sc);if(sc==qs.length)S.perf=1;log("qz",id,sc,qs.length);app.innerHTML=`<section class="wrap"><div class="card big"><div class="em">${sc>=qs.length-1?"🏆":"🌟"}</div><h1>${T("score")} ${sc} ${T("of")} ${qs.length}</h1><p style="font-size:2rem">${"⭐".repeat(sc)||"🌱"}</p><div class="row"><a class="btn o" href="#quiz-${id}" onclick="setTimeout(go,0)">${T("again")}</a><a class="btn bl" href="#lessons">${T("trail")}</a></div></div></section>`;if(sc>=qs.length-1)confetti(120);awardCheck()};
+$("#app").onclick=e=>{if(e.target.id=="nx"){++i<qs.length?draw():end()}};draw()};
+R.welcome=()=>{let a=S.age||0;const ages=[[1,"4–5","🌱"],[2,"6–7","🌿"],[3,"8–10","🌳"]];
+app.innerHTML=`<section class="wrap"><div class="card big" style="max-width:560px;margin:auto"><svg width="90" height="90"><use href="#lion"/></svg><h1>${T("wt")}</h1><p>${T("wsub")}</p><p><label for="wn"><b>${T("name")}</b></label><br><input id="wn" maxlength="24" autocomplete="off" style="width:100%;max-width:340px;margin-top:6px"></p><p><b>${T("age")}</b></p><div class="row" role="group" aria-label="${T("age")}">${ages.map(([v,t,e])=>`<button class="btn y ag" data-v="${v}" aria-pressed="false">${e} ${t}</button>`).join("")}</div><p class="fb" id="er" role="alert" style="color:#b3261e"></p><button class="btn g" id="gb">${T("go")} ▶</button></div></section>`;
+$("#wn").value=S.name||"";
+const mark=()=>document.querySelectorAll(".ag").forEach(b=>{const on=+b.dataset.v==a;b.setAttribute("aria-pressed",on);b.style.outline=on?"4px solid #2e7d32":"none";b.style.background=on?"#2e7d32":"";b.style.color=on?"#fff":""});
+document.querySelectorAll(".ag").forEach(b=>b.onclick=()=>{a=+b.dataset.v;mark()});mark();
+$("#gb").onclick=()=>{const n=$("#wn").value.trim();if(!n)return $("#er").textContent=T("e1");if(!a)return $("#er").textContent=T("e2");S.name=n;S.age=a;log("prof",n,a);chrome();location.hash="#home";go();confetti(40)}};
+R.progress=()=>{const nd=need().filter(i=>S.done[i]).length,p=Math.round(nd/need().length*100);app.innerHTML=`<section class="wrap"><h1>📈 ${T("progress")}</h1><div class="card"><p><b>⭐ ${stars()}</b> ${T("stars")} · <b>${nd}/${need().length}</b> ${T("lessonsdone")}</p><div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${p}"><i style="width:${p}%"></i></div></div>${cnt()||Object.keys(S.best).length?"":`<div class="card big" style="margin-top:16px"><div class="em">🌱</div><p>${T("ep")}</p><a class="btn g" href="#lesson-1">${T("start")}</a></div>`}<div class="tbl" style="margin-top:16px">${LS.map((l,i)=>`<div class="card pr"><span style="font-size:2rem">${l.e}</span><span class="nm">${l.n[X()]}</span><span>${S.done[i+1]?"✅":"⬜"}</span><span>${T("best")}: ${S.best[i+1]!=null?S.best[i+1]+" ⭐":"–"}</span></div>`).join("")}</div></section>`};
+R.awards=()=>{const n=S.aw.length;app.innerHTML=`<section class="wrap"><h1>🏅 ${T("awards")} (${n}/${AW.length})</h1>${n?"":`<div class="card big" style="margin-bottom:16px"><p>${T("ea")}</p><a class="btn g" href="#lesson-1">${T("start")}</a></div>`}<div class="grid">${AW.map(a=>`<div class="card bd ${S.aw.includes(a[1])?"":"lock"}"><div class="ic">${a[0]}</div><h3>${a[2][X()]}</h3><p>${a[3][X()]}</p></div>`).join("")}</div></section>`};
+R.cert=()=>{const nd=need().filter(i=>S.done[i]).length;if(nd<need().length){app.innerHTML=`<section class="wrap"><div class="card big"><div class="em">🔒</div><h1>${T("cert")}</h1><p>${T("lockc")}</p><p><b>${nd} / ${need().length}</b></p><div class="bar"><i style="width:${nd/need().length*100}%"></i></div><a class="btn g" href="#lessons">${T("trail")}</a></div></section>`;return}
+app.innerHTML=`<section class="wrap"><div class="row noprint" style="margin:0 0 16px"><label for="nm">${T("name")}: <input id="nm" maxlength="24" autocomplete="off"></label><button class="btn o" id="cl">🎊 ${T("cel")}</button></div><div class="cert"><svg width="80" height="80"><use href="#lion"/></svg><h2>${T("ct")}</h2><p>${T("given")}</p><div class="cn" id="cn"></div><p style="margin-top:12px">${T("cdone")}</p><p>${new Date().toLocaleDateString(S.lang=="sw"?"sw-KE":"en-GB",{day:"numeric",month:"long",year:"numeric"})}</p><p>🦒 KenaQuest · Simba the Lion 🦁</p></div><p class="noprint sw" style="text-align:center">${T("pdf")}</p></section>`;
+const i=$("#nm");i.value=S.name||"";$("#cn").textContent=S.name||"";i.oninput=()=>{S.name=i.value.trim();$("#cn").textContent=S.name;save()};$("#cl").onclick=()=>confetti(220);
+if(!S.cs){S.cs=1;log("ct");confetti(220)}};
+function chrome(){document.documentElement.lang=S.lang;const l=[["home","home"],["lessons","learn"],["awards","awards"],["progress","progress"],["cert","cert"]].map(([h,k])=>`<a href="#${h}">${T(k)}</a>`).join("");document.querySelectorAll("nav").forEach(n=>n.innerHTML=l);$("#lg").textContent="🌍 "+T("lang");$("#lg").setAttribute("aria-label",S.lang=="sw"?"Switch to English":"Badilisha kuwa Kiswahili");$("#ftx").innerHTML=`<b>🦁 KenaQuest</b> — ${T("mission")}<br><a href="#welcome" style="color:var(--b);font-weight:600">✏️ ${T("edit")}</a>`;$("#ftn").textContent=T("grown");actView();$("#rs").textContent=T("reset")}
+function go(){const[p,n]=(location.hash.slice(1)||"home").split("-");((!S.age&&p!="welcome")?R.welcome:(R[p]||R.home))(+n||0);const m={lesson:"lessons",quiz:"lessons"}[p]||p;document.querySelectorAll("nav a").forEach(a=>a.getAttribute("href")=="#"+m?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));scrollTo(0,0);window.speechSynthesis&&p!="lesson"&&p!="quiz"&&speechSynthesis.cancel()}
+function switchLang(){S.lang=S.lang=="sw"?"en":"sw";save();chrome();go()}
+let arm=0;function reset(){if(!arm){arm=1;$("#rs").textContent=T("sure");setTimeout(()=>{arm=0;$("#rs").textContent=T("reset")},3000)}else{S={done:{},best:{},aw:[],lang:S.lang,name:""};save();arm=0;chrome();location.hash="#home";go();toast(T("resetd"))}}
+addEventListener("hashchange",go);chrome();go();
+</script>
+</body>
+</html>
